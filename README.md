@@ -21,7 +21,7 @@ npm install -D @hazae41/tscousin
 
 ## Usage
 
-TSC will transpile ./src into ./out and then TSCousin will rewrite "@/*" paths and rewrite .(m)ts(x) imports into .(m)js(x) or .d.(m)ts(x) imports
+TSC will transpile `./src` into `./out` and then TSCousin will rewrite `@/*` paths and rewrite `.(m)ts(x)` imports into `.(m)js(x)` or `.d.(m)ts(x)` imports
 
 ```bash
 tsc && tscousin
