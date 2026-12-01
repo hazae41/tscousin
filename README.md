@@ -1,6 +1,6 @@
 # TSCousin
 
-Zero-config supply-chain hardened TypeScript paths and extensions rewriter
+TypeScript paths and extensions rewriter
 
 ```bash
 npm install -D @hazae41/tscousin
@@ -21,7 +21,7 @@ npm install -D @hazae41/tscousin
 
 ## Usage
 
-TSC will transpile ./src into ./out and then TSCousin will rewrite paths from ./out and also rewrite .(m)ts(x) imports into .js imports
+TSC will transpile ./src into ./out and then TSCousin will rewrite "@/*" paths and rewrite .(m)ts(x) imports into .(m)js(x) or .d.(m)ts(x) imports
 
 ```bash
 tsc && tscousin
@@ -38,7 +38,8 @@ tsc && tscousin
     "moduleResolution": "nodenext",
     "outDir": "./out",
     "declaration": true,
-    "noCheck": true
+    "noCheck": true,
+    "strict": true
   },
   "include": [
     "./src/**/*"
